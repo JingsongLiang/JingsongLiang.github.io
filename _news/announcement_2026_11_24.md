@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our new work on visual-tactile world-action model, UniTacWAM, ranks 1st on Dex2Bench! 🏆
+Our new work on visual-tactile world-action model, UniTacWAM, ranks 1st on [Bench2Dex](https://bench2dex.github.io/#results)! 🏆
