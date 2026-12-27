@@ -6,7 +6,7 @@ subtitle: Ph.D. Student at Nanyang Technological University
 
 profile:
   align: right
-  image: jingsong.jpg
+  image: jingsongliang.jpg
   image_circular: false # crops the image to make it circular
   # more_info: >
   #   <p>555 your office number</p>
